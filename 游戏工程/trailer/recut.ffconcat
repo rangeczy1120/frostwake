@@ -1,0 +1,9 @@
+ffconcat version 1.0
+file 'picture.mp4'
+outpoint 87.933333
+duration 88
+file 'clear.mp4'
+duration 8
+file 'picture.mp4'
+inpoint 96
+duration 24

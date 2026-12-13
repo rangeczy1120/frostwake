@@ -1,0 +1,9 @@
+{
+  "name": "frostwake",
+  "private": true,
+  "type": "module",
+  "version": "3.0.0",
+  "scripts": {"build":"node build.mjs","test":"node --test sim.test.js","check:browser":"node check.mjs"},
+  "dependencies": {"three":"0.180.0"},
+  "devDependencies":{"esbuild":"0.25.11","playwright-core":"1.56.1"}
+}

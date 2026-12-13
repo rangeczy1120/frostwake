@@ -1,0 +1,19 @@
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+/.codex/
+/.agents/
+/.aws/
+/游戏工程/testout/
+/游戏工程/qa.html
+
+# 发布成品由 GitHub Releases 提供
+/*.mp4
+
+# 宣传片渲染缓存及可重建的音视频
+/游戏工程/trailer/*.mp4
+/游戏工程/trailer/*.wav
+/游戏工程/trailer/*.jpg
